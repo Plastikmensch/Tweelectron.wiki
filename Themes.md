@@ -1,6 +1,6 @@
 ## File Locations
-On Windows: `%AppData%/Tweelectron/themes`
-On Linux: `$HOME/.config/Tweelectron/themes`
+* On Windows: `%AppData%/Tweelectron/themes`
+* On Linux: `$HOME/.config/Tweelectron/themes`
 
 ## Creating Themes
 * You can use `Truly Dark.css` as a template.
